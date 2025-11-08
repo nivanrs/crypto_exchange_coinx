@@ -1,0 +1,29 @@
+[0m21:53:43.189140 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x11416bc50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113598710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x113598a90>]}
+
+
+============================== 21:53:43.191723 | 55e84389-e334-4b42-ac31-15ac5f6ad79c ==============================
+[0m21:53:43.191723 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:53:43.192031 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt init coinx', 'log_cache_events': 'False', 'write_json': 'True', 'empty': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'use_colors': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'printer_width': '80', 'partial_parse': 'True', 'quiet': 'False', 'fail_fast': 'False', 'introspect': 'True', 'log_path': 'logs', 'profiles_dir': '/Users/nivanrs/.dbt', 'version_check': 'True', 'send_anonymous_usage_stats': 'True', 'debug': 'False', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None'}
+[0m21:53:43.207130 [debug] [MainThread]: Starter project path: /Users/nivanrs/miniconda3/lib/python3.11/site-packages/dbt/include/starter_project
+[0m21:53:43.212607 [info ] [MainThread]: 
+Your new dbt project "coinx" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m21:53:43.212860 [info ] [MainThread]: Setting up your profile.
+[0m21:53:50.871667 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 7.7228265, "process_in_blocks": "0", "process_kernel_time": 0.17813, "process_mem_max_rss": "115785728", "process_out_blocks": "0", "process_user_time": 0.672653}
+[0m21:53:50.872266 [debug] [MainThread]: Command `dbt init` succeeded at 21:53:50.872175 after 7.72 seconds
+[0m21:53:50.872585 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x10505afd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050a3e50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1050a3e90>]}
+[0m21:53:50.872852 [debug] [MainThread]: Flushing usage events
+[0m21:53:52.019443 [debug] [MainThread]: An error was encountered while trying to flush usage events
